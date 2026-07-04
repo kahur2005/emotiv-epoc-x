@@ -1,0 +1,9 @@
+# --- Emotiv EPOC X raw-EEG pipeline (no SDK / no Cortex) ---
+# Min-version pins so pip resolves wheels for your Python (3.14).
+hidapi>=0.14.0        # USB HID access (bundles hidapi DLL on Windows)
+pycryptodome>=3.20    # AES-128-ECB decryption
+numpy>=2.1
+pandas>=2.2
+pyqtgraph>=0.13.7     # real-time dashboard
+PyQt6>=6.7            # pyqtgraph backend
+pylsl>=1.16           # optional: Lab Streaming Layer outlet
